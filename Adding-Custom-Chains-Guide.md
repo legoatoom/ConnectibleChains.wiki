@@ -1,4 +1,8 @@
+| ℹ️ This Guide is made for the Fabric version    |
+|--------------------------------------------------|
 ## 1. Register the item
+
+
 
 To register you chain item you need to add it to the `connectiable_chains:chain_types` registry.  
 This can be done by following these steps:
