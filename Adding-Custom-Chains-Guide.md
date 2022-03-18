@@ -1,5 +1,3 @@
-# Adding Custom Chains Guide
-
 ## 1. Register the item
 
 To register you chain item you need to add it to the `connectiable_chains:chain_types` registry.  
