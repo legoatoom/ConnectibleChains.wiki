@@ -1,7 +1,3 @@
-Welcome to the ConnectibleChains wiki!
-
-Currently the only info is about adding custom chains from your mod to be compatible with this mod.
-
 # Adding Custom Chains Guide
 
 ## 1. Register the item
