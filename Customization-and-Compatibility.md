@@ -1,4 +1,4 @@
-# Customization and Compatibility
+
 ## Compatibility with other mods.
 Other mods might add different chains (or other items). 
 The mod uses the `connectiblechains:catenary_items` to see items that are compatible.
