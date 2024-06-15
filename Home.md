@@ -5,6 +5,18 @@ This wiki will explain how the mod works, and how to customize it as a mod(pack)
 # Disclaimer
 This wiki, unless otherwise stated, always refers to the latest version of the mod. If you're arriving from an earlier version, or from a modpack, keep in mind details may have changed since then, or customized to a different form of gameplay.
 
+# The mod
+**ConnectibleChains** is a mod that allows the user to create catenaries between fences/walls/iron_bars using a chain/lead.
+
+The chain has a maximum length, that can be changed with a config.
+
+The chain has a drip config, specifying how much it has to hang.
+
+Each item that is compatible will have a tooltip displaying it, you can disable this tooltip if you want.
+
+To place a chain normally, you need to sneak-place it.
+
+
 # Contributing
 If you would like to help out with contributing, here is some info that will help.
 
