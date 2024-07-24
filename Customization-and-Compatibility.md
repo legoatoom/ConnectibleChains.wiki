@@ -1,7 +1,7 @@
 
 ## Compatibility with other mods.
 Other mods might add different chains (or other items). 
-The mod uses the `connectiblechains:catenary_items` to see items that are compatible.
+The mod uses the `connectiblechains:catenary_items` item tag to see items that are compatible.
 This tag also extends `c:chains`, such that all chains are automatically compatible.
 
 So, if your item is a chain, make sure it is in `c:chains`, otherwise add it to the `catenary_items` tag.
