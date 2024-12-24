@@ -12,7 +12,7 @@ By default, the mod assumes that any given compatible item has a item texture an
 
 It uses the item texture for the knot, and the block texture for the chain.
 
-For the model, by default is uses `connectiblechains:cross`. However there are who other possible:
+For the model, by default is uses `connectiblechains:cross`. However the following are possible:
 - `connectiblechains:square`
 - `connectiblechains:plus`
 
