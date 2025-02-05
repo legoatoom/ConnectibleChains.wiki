@@ -20,13 +20,14 @@ For the model, by default is uses `connectiblechains:cross`. However the followi
 To change this, you will need to create a model JSON file at this location using the following format.
 
 `assets/<namespace>/models/entity/connectiblechains/<item_id>.json`
-```json
+```json5
 {
   "textures": {
     "chain": "namespace:path_to_chain_texture",
     "knot": "namespace:path_to_knot_texture"
   },
-  "model" : "namespace:name_of_model_type"
+  "model" : "namespace:name_of_model_type", //optional, default: cross
+  "uv" : [array of 4 integers that determine the for the chain-texture what pixels to use; side-a-start, side-a-end, side-b-start, side-b-x-end] // optional, defaults to 0,3,3,6
 }
 ```
 > [!NOTE]
