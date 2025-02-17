@@ -31,7 +31,7 @@ If you want to create a translation for your language, feel free to make a pull 
 > [!TIP]
 > Some languages have variations. When creating a translation, consider if they also work for the variations.
 
-### Current Languages as of v2.4.1
+### Current Languages as of v2.5.2
 | Language      | Status        | Note/Credit |
 | ------------- | ------------- | --------------- |
 | `en_us`       | Standard      | |
