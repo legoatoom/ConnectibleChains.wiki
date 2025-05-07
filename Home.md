@@ -31,15 +31,17 @@ If you want to create a translation for your language, feel free to make a pull 
 > [!TIP]
 > Some languages have variations. When creating a translation, consider if they also work for the variations.
 
-### Current Languages as of v2.5.2
+### Current Languages as of v2.5.3
 | Language      | Status        | Note/Credit |
 | ------------- | ------------- | --------------- |
 | `en_us`       | Standard      | |
-| `es_ar`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
-| `es_cl`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
-| `es_ec`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
-| `es_es`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
+| `es_ar`       | ✅ Done       | Texaliuz |
+| `es_cl`       | 🔄 Partial    | Copied from `es_mx` - Might have dialect inconsistencies |
+| `es_ec`       | 🔄 Partial     | Copied from `es_mx` - Might have dialect inconsistencies |
+| `es_es`       | 🔄 Partial     | Copied from `es_mx` - Might have dialect inconsistencies |
 | `es_mx`       | 🔄 Partial       | TheLegendofSaram |
 | `es_uy`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
 | `es_ve`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
+| `nl_nl`  | ✅ Done |  |
 | `ru_ru`       | 🔄 Partial         | Alexander317 |
+| `zh_tw`       | ✅ Done | dirtTW |
