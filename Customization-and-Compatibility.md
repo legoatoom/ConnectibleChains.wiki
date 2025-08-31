@@ -7,6 +7,7 @@ This tag also extends `c:chains`, such that all chains are automatically compati
 So, if your item is a chain, make sure it is in `c:chains`, otherwise add it to the `catenary_items` tag.
 
 ## Textures & Model
+Optionally, if the default model does not work, you can customize it.
 The mod has two textures it uses, the `chain` and the `knot`.
 By default, the mod assumes that any given compatible item has a item texture and block texture.
 
