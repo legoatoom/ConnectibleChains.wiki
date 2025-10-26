@@ -45,4 +45,4 @@ If you want to create a translation for your language, feel free to make a pull 
 | `nl_nl`  | ✅ Done |  |
 | `ru_ru`       | 🔄 Partial         | Alexander317 |
 | `zh_tw`       | ✅ Done | dirtTW |
-| `zh_cn`       | ✅ Done | [A012pyshjs210](https://github.com/A012pyshjs210)
+| `zh_cn`       | ✅ Done | A012pyshjs210 |
