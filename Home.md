@@ -31,7 +31,7 @@ If you want to create a translation for your language, feel free to make a pull 
 > [!TIP]
 > Some languages have variations. When creating a translation, consider if they also work for the variations.
 
-### Current Languages as of v2.5.4
+### Current Languages as of v2.5.5
 | Language      | Status        | Note/Credit |
 | ------------- | ------------- | --------------- |
 | `en_us`       | Standard      | |
@@ -45,3 +45,4 @@ If you want to create a translation for your language, feel free to make a pull 
 | `nl_nl`  | ✅ Done |  |
 | `ru_ru`       | 🔄 Partial         | Alexander317 |
 | `zh_tw`       | ✅ Done | dirtTW |
+| `zh_cn`       | ✅ Done | [A012pyshjs210](https://github.com/A012pyshjs210)
