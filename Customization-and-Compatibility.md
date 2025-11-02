@@ -28,7 +28,7 @@ To change this, you will need to create a model JSON file at this location using
     "knot": "namespace:path_to_knot_texture"
   },
   "model" : "namespace:name_of_model_type", //optional, default: cross
-  "uv" : [array of 4 integers that determine the for the chain-texture what pixels to use; side-a-start, side-a-end, side-b-start, side-b-end] // optional, defaults to 0,3,3,6
+  "uv" : [array of 4 integers that determine for the chain-texture what pixels to use; side-a-start, side-a-end, side-b-start, side-b-end] // optional, defaults to 0,3,3,6
 }
 ```
 > [!NOTE]
