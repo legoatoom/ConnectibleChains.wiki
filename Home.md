@@ -31,7 +31,7 @@ If you want to create a translation for your language, feel free to make a pull 
 > [!TIP]
 > Some languages have variations. When creating a translation, consider if they also work for the variations.
 
-### Current Languages as of v2.5.5
+### Current Languages as of v2.5.6
 | Language      | Status        | Note/Credit |
 | ------------- | ------------- | --------------- |
 | `en_us`       | Standard      | |
@@ -42,6 +42,7 @@ If you want to create a translation for your language, feel free to make a pull 
 | `es_mx`       | 🔄 Partial       | TheLegendofSaram |
 | `es_uy`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
 | `es_ve`       | 🔄 Partial       | Copied from `es_mx` - Might have dialect inconsistencies |
+| `ja_jp`| ✅ Done | maeko802 |
 | `nl_nl`  | ✅ Done |  |
 | `ru_ru`       | 🔄 Partial         | Alexander317 |
 | `zh_tw`       | ✅ Done | dirtTW |
